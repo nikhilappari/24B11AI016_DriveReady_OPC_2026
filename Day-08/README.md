@@ -3,7 +3,7 @@
 **Course:** AI Agents Workshop (Level 3: Multi-Agent Systems)  
 **Session:** Day 8 (Session 3 of 3) · Offline Lab  
 **Student:** MOHAN VENKATA NIKHIL APPARI  
-**Roll Number:** 24B11AI016 
+**Roll Number:** 24B11AI016   
 **Custom Business Project:** **Smart Supermarket – AI-Powered Business Operations System**  
 **Model Provider:** Groq (`openai/gpt-oss-120b`) / Google Gemini (`gemini-2.5-flash`)  
 **Frameworks:** LangGraph (`StateGraph`, `START`, `END`, `interrupt`, `Command`, `GraphRecursionError`), SQLite, Pydantic, Streamlit
