@@ -1,0 +1,29 @@
+sku,barcode,name,category,unit,unit_price,supplier_id
+ATT-001,8901001,Aashirvaad Atta (5kg),Staples,packet,260.0,SUP-01
+RIC-002,8901002,Sona Masoori Rice Bags (25kg),Staples,bag,1350.0,SUP-01
+MLK-003,8901003,Heritage Full Cream Milk (500ml),Dairy,packet,30.0,SUP-02
+BRD-004,8901004,Britannia Whole Wheat Bread,Bakery,loaf,50.0,SUP-02
+YGT-005,8901005,Amul Masti Curd (400g),Dairy,cup,35.0,SUP-02
+CRN-006,8901006,Kellogg's Cornflakes (475g),Breakfast,box,195.0,SUP-03
+OIL-007,8901007,Freedom Sunflower Oil (1L),Staples,pouch,145.0,SUP-01
+DAL-008,8901008,Tata Sampann Toor Dal (1kg),Staples,pack,185.0,SUP-01
+TEA-009,8901009,Red Label Tea (500g),Beverages,pack,275.0,SUP-03
+BIS-010,8901010,Parle-G Gold Biscuits (1kg),Snacks,pack,110.0,SUP-03
+EGG-011,8901011,Farm Fresh Eggs (12pc Tray),Dairy,tray,84.0,SUP-02
+VEG-012,8901012,Fresh Tomatoes (1kg),Produce,kg,40.0,SUP-04
+SUG-013,8901013,Madhur Pure Sugar (1kg),Staples,pack,54.0,SUP-01
+SLT-014,8901014,Tata Iodized Salt (1kg),Staples,pack,28.0,SUP-01
+BSR-015,8901015,India Gate Basmati Rice (5kg),Staples,bag,620.0,SUP-01
+BTR-016,8901016,Amul Pasteurised Butter (500g),Dairy,pack,285.0,SUP-02
+PNR-017,8901017,Heritage Fresh Paneer (200g),Dairy,pack,95.0,SUP-02
+COF-018,8901018,Bru Instant Coffee (200g),Beverages,jar,340.0,SUP-03
+JUC-019,8901019,Tropicana Mango Juice (1L),Beverages,carton,125.0,SUP-03
+OAT-020,8901020,Quaker Rolled Oats (1kg),Breakfast,pack,210.0,SUP-03
+NOD-021,8901021,Maggi 2-Minute Noodles (12-Pack),Snacks,pack,168.0,SUP-03
+CHP-022,8901022,Lay's Classic Salted (90g),Snacks,pack,50.0,SUP-03
+CHO-023,8901023,Cadbury Dairy Milk Silk (150g),Snacks,bar,180.0,SUP-03
+ONI-024,8901024,Red Onions (1kg),Produce,kg,45.0,SUP-04
+POT-025,8901025,Fresh Potatoes (1kg),Produce,kg,36.0,SUP-04
+BAN-026,8901026,Yelakki Bananas (1 Dozen),Produce,dozen,65.0,SUP-04
+DET-027,8901027,Surf Excel Easy Wash (1.5kg),Household,pack,235.0,SUP-05
+VIM-028,8901028,Vim Dishwash Gel (750ml),Household,bottle,155.0,SUP-05

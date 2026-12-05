@@ -1,0 +1,6 @@
+supplier_id,name,contact_person,phone,city,category_focus,cost_ratio
+SUP-01,Godavari Grains & Staples Wholesale,Ramesh Naidu,+91-98481-11220,Rajahmundry,Staples & Grains,0.80
+SUP-02,Coastal Dairy & Fresh Foods,Lakshmi Devi,+91-98482-33440,Rajahmundry,Dairy & Bakery,0.82
+SUP-03,Andhra FMCG Distributors,Kiran Kumar,+91-98483-55660,Vijayawada,Beverages & Snacks,0.84
+SUP-04,Kadiyam Farm Produce Co-op,Suresh Babu,+91-98484-77880,Kadiyam,Fresh Produce,0.78
+SUP-05,Deccan Home & Personal Care Agency,Anitha Rao,+91-98485-99110,Rajahmundry,Household & Hygiene,0.81
